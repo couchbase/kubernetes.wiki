@@ -2,6 +2,7 @@ To make etcd work it was just a matter of appending the protocol to the "etcd-se
 
 As far as the "tectonic" config, it's really just the kubernetes config.  That being said here are the definitions are attached and here is the workflow:
 
+```
 kubectl create -f etcd2.service.json
 kubectl create -f couchbase.service.json
 kubectl create -f sync-gateway.service.json
@@ -22,7 +23,7 @@ kubectl create -f couchbase.rc.json
 
 # deploy the sync gateway
 kubectl create -f sync-gateway.rc.json
-
+```
 
 ## Minimal sidekick
 
