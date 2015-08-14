@@ -1,9 +1,17 @@
 
 ## Install cloud-sdk
 
+The `cloud-sdk` toolkit is required to interact with GKE.
+
+**Install via standard method**
+
+```
+$ curl https://sdk.cloud.google.com | bash
+```
+
 **Via docker container**
 
-I installed the cloud-sdk within a Docker container in order to avoid worrying about getting into PDH (Python Dependency Hell).
+You can also run this under a Docker container if that works better for you:
 
 ```
 $ docker pull google/cloud-sdk
@@ -11,10 +19,4 @@ $ docker run -ti google/cloud-sdk /bin/bash
 # gcloud auth login
 Go to the following link in your browser:
 ... etc
-```
-
-**Standard method**
-
-```
-$ curl https://sdk.cloud.google.com | bash
 ```
