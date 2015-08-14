@@ -20,3 +20,18 @@ $ docker run -ti google/cloud-sdk /bin/bash
 Go to the following link in your browser:
 ... etc
 ```
+
+## Setup cloud-sdk
+
+Now enable the alpha components:
+
+```
+$ gcloud components update alpha
+```
+
+And set the zone:
+
+```
+$ gcloud config set compute/zone us-central1-b
+```
+
