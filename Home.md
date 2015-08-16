@@ -1,4 +1,4 @@
 Welcome to the Couchbase Kubernetes wiki!
 
-* [[Running on Google Container Engine (GKE)]
+* [[Running on Google Container Engine (GKE)]]
 * [[Running on CoreOS Tectonic]]
